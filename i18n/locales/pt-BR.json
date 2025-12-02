@@ -1,0 +1,87 @@
+{
+  "nav": {
+    "home": "Início",
+    "about": "Sobre",
+    "skills": "Habilidades",
+    "projects": "Projetos",
+    "contact": "Contato"
+  },
+  "hero": {
+    "greeting": "Olá, eu sou Gabriel Inácio",
+    "title": "Desenvolvedor Full Stack",
+    "subtitle": "Criando experiências web incríveis com tecnologias modernas",
+    "cta": {
+      "primary": "Ver Projetos",
+      "secondary": "Entre em Contato"
+    }
+  },
+  "about": {
+    "title": "Sobre Mim",
+    "description": "Sou um desenvolvedor apaixonado por criar soluções inovadoras e funcionais. Com experiência em desenvolvimento web moderno, busco sempre entregar produtos de qualidade com as melhores práticas do mercado.",
+    "stats": {
+      "experience": "Anos de Experiência",
+      "projects": "Projetos Concluídos",
+      "clients": "Clientes Satisfeitos"
+    }
+  },
+  "skills": {
+    "title": "Minhas Habilidades",
+    "subtitle": "Tecnologias e ferramentas que domino",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "tools": "Ferramentas",
+      "other": "Outros"
+    }
+  },
+  "projects": {
+    "title": "Projetos em Destaque",
+    "subtitle": "Alguns dos meus trabalhos recentes",
+    "viewProject": "Ver Projeto",
+    "viewCode": "Ver Código",
+    "viewDemo": "Ver Demo",
+    "noDescription": "Sem descrição disponível",
+    "tags": "Tecnologias"
+  },
+  "contact": {
+    "title": "Entre em Contato",
+    "subtitle": "Tem um projeto em mente? Vamos conversar!",
+    "form": {
+      "name": "Nome",
+      "namePlaceholder": "Seu nome completo",
+      "email": "E-mail",
+      "emailPlaceholder": "seu\\u0040email.com",
+      "subject": "Assunto",
+      "subjectPlaceholder": "Sobre o que você quer falar?",
+      "message": "Mensagem",
+      "messagePlaceholder": "Descreva seu projeto ou dúvida...",
+      "submit": "Enviar Mensagem",
+      "sending": "Enviando...",
+      "success": "Mensagem enviada com sucesso!",
+      "error": "Erro ao enviar mensagem. Tente novamente.",
+      "nameRequired": "Nome é obrigatório",
+      "emailInvalid": "E-mail inválido",
+      "subjectRequired": "Assunto é obrigatório",
+      "messageRequired": "Mensagem é obrigatória"
+    },
+    "info": {
+      "email": "E-mail",
+      "location": "Localização",
+      "phone": "Telefone"
+    }
+  },
+  "footer": {
+    "rights": "Todos os direitos reservados",
+    "builtWith": "Desenvolvido com",
+    "social": "Redes Sociais"
+  },
+  "common": {
+    "loading": "Carregando...",
+    "readMore": "Ler Mais",
+    "close": "Fechar",
+    "open": "Abrir",
+    "next": "Próximo",
+    "previous": "Anterior",
+    "backToTop": "Voltar ao Topo"
+  }
+}
